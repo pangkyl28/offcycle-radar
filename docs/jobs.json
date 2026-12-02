@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:18:16+00:00",
+  "updated_at": "2026-12-02T04:34:08+00:00",
   "jobs": [
     {
       "id": "42bd1ea97d24fe3375c5",
@@ -13,8 +13,7 @@
       "confidence": "Confirmed",
       "score": 75,
       "sources": [
-        "QuantScraper 2027",
-        "Belvedere Trading"
+        "QuantScraper 2027"
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
@@ -71,23 +70,6 @@
       "is_new": false
     },
     {
-      "id": "270e3086dcbb39b4b4e6",
-      "company": "Millennium",
-      "title": "Off-Cycle Trading Intern, 2027, Hong Kong",
-      "location": "Hong Kong",
-      "url": "https://campusjobs.mlp.com/careers/job/755959251279",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Off-cycle",
-      "confidence": "Confirmed",
-      "score": 65,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
       "id": "1858533abef6e54e0247",
       "company": "Millennium",
       "title": "Off-Cycle Trading Intern, 2027, Shanghai",
@@ -121,6 +103,23 @@
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
+    },
+    {
+      "id": "a0333f2017140cd85654",
+      "company": "Netic",
+      "title": "Software Engineer, Intern",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application",
+      "source": "Netic",
+      "track": "SWE",
+      "term": "Winter 2027",
+      "confidence": "Confirmed",
+      "score": 60,
+      "sources": [
+        "Netic"
+      ],
+      "first_seen": "2026-12-02T04:34:08+00:00",
+      "is_new": true
     },
     {
       "id": "3a672fe705f196ec5430",
@@ -339,23 +338,6 @@
       "score": 45,
       "sources": [
         "2027 US Internship List"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "7474afa8374bffc32f68",
-      "company": "Man Group",
-      "title": "Systematic Fast Trading Intern",
-      "location": "New York",
-      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5012801101",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 40,
-      "sources": [
-        "QuantScraper 2027"
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
@@ -1385,23 +1367,6 @@
       "is_new": false
     },
     {
-      "id": "0f559785eecd93d062d7",
-      "company": "IMC Trading",
-      "title": "Software Engineer Intern",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4667854101",
-      "source": "IMC Trading",
-      "track": "SWE",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 25,
-      "sources": [
-        "IMC Trading"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
       "id": "9f26785cdfa0098afd78",
       "company": "IMC Trading",
       "title": "Software Engineer Intern 2027",
@@ -1423,7 +1388,7 @@
     {
       "name": "QuantScraper 2027",
       "status": "OK",
-      "matches": 28
+      "matches": 26
     },
     {
       "name": "2027 US Internship List",
@@ -1433,7 +1398,7 @@
     {
       "name": "Belvedere Trading",
       "status": "OK",
-      "matches": 1
+      "matches": 0
     },
     {
       "name": "QuantCo",
@@ -1468,7 +1433,7 @@
     {
       "name": "IMC Trading",
       "status": "OK",
-      "matches": 6
+      "matches": 5
     },
     {
       "name": "Man Group",
@@ -1478,16 +1443,16 @@
     {
       "name": "Netic",
       "status": "OK",
-      "matches": 0
+      "matches": 1
     }
   ],
   "summary": {
-    "total": 83,
+    "total": 81,
     "swe": 36,
-    "quant": 47,
+    "quant": 45,
     "confirmed": 15,
-    "possible": 68,
-    "new_this_week": 1
+    "possible": 66,
+    "new_this_week": 2
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
 }
