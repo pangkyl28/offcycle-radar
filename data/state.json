@@ -119,7 +119,7 @@
   ],
   "snapshots": {
     "github_quant:QuantScraper 2027:https://raw.githubusercontent.com/quant-scraper/Quant-Internships-New-Grad-2027/main/README.md": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
         {
           "id": "85ca82677dc6dac59216",
@@ -168,6 +168,18 @@
           "term": "Term unspecified",
           "confidence": "Possible",
           "score": 30
+        },
+        {
+          "id": "270e3086dcbb39b4b4e6",
+          "company": "Millennium",
+          "title": "Off-Cycle Trading Intern, 2027, Hong Kong",
+          "location": "Hong Kong",
+          "url": "https://campusjobs.mlp.com/careers/job/755959251279",
+          "source": "QuantScraper 2027",
+          "track": "Quant",
+          "term": "Off-cycle",
+          "confidence": "Confirmed",
+          "score": 65
         },
         {
           "id": "1858533abef6e54e0247",
@@ -230,18 +242,6 @@
           "score": 30
         },
         {
-          "id": "b3199e83b7fed82a4659",
-          "company": "Citadel",
-          "title": "Trader: Fixed Income & Macro Rotational Trader - Intern (US)",
-          "location": "Greenwich, Miami +1",
-          "url": "https://www.citadel.com/careers/details/trader-fixed-income-macro-rotational-trader-intern-us/",
-          "source": "QuantScraper 2027",
-          "track": "Quant",
-          "term": "Term unspecified",
-          "confidence": "Possible",
-          "score": 30
-        },
-        {
           "id": "a02fc80d003eba04e33a",
           "company": "Jump Trading",
           "title": "Campus Quantitative Trader (Intern)",
@@ -288,30 +288,6 @@
           "term": "Term unspecified",
           "confidence": "Possible",
           "score": 40
-        },
-        {
-          "id": "42bd1ea97d24fe3375c5",
-          "company": "Belvedere Trading",
-          "title": "Quantitative Trading Intern - Winter Quarter 2027",
-          "location": "Chicago",
-          "url": "https://jobs.lever.co/belvederetrading/8f06f221-8777-4a4d-b035-40882db5f4a0",
-          "source": "QuantScraper 2027",
-          "track": "Quant",
-          "term": "Winter 2027",
-          "confidence": "Confirmed",
-          "score": 75
-        },
-        {
-          "id": "f011667dd000b690e4c0",
-          "company": "Virtu Financial",
-          "title": "2027 Internship - Quantitative Trading",
-          "location": "Singapore",
-          "url": "https://job-boards.greenhouse.io/virtu/jobs/5208637002",
-          "source": "QuantScraper 2027",
-          "track": "Quant",
-          "term": "Term unspecified",
-          "confidence": "Possible",
-          "score": 30
         },
         {
           "id": "ef2795415dcbbc10f457",
@@ -386,18 +362,6 @@
           "score": 30
         },
         {
-          "id": "383c5ba2ea1c5d0df307",
-          "company": "IMC",
-          "title": "Quantitative Trader Intern 2027",
-          "location": "Hong Kong",
-          "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941205101",
-          "source": "QuantScraper 2027",
-          "track": "Quant",
-          "term": "Term unspecified",
-          "confidence": "Possible",
-          "score": 30
-        },
-        {
           "id": "ef2a416ba63719452f81",
           "company": "IMC",
           "title": "Trader Intern",
@@ -432,11 +396,23 @@
           "term": "Term unspecified",
           "confidence": "Possible",
           "score": 30
+        },
+        {
+          "id": "f011667dd000b690e4c0",
+          "company": "Virtu Financial",
+          "title": "2027 Internship - Quantitative Trading",
+          "location": "Singapore",
+          "url": "https://job-boards.greenhouse.io/virtu/jobs/5208637002",
+          "source": "QuantScraper 2027",
+          "track": "Quant",
+          "term": "Term unspecified",
+          "confidence": "Possible",
+          "score": 30
         }
       ]
     },
     "github_general:2027 US Internship List:https://raw.githubusercontent.com/sndsh404/summer-2027-internships/main/README.md": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
         {
           "id": "61340cad16a0223850af",
@@ -885,11 +861,11 @@
       ]
     },
     "lever:Belvedere Trading:belvederetrading": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": []
     },
     "lever:QuantCo:quantco-": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
         {
           "id": "5ced777b43bdc3725530",
@@ -906,7 +882,7 @@
       ]
     },
     "greenhouse:Point72:point72": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
         {
           "id": "7dde0d557120d1afa91b",
@@ -995,11 +971,11 @@
       ]
     },
     "greenhouse:Chicago Trading Company:ctccampusboard": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": []
     },
     "greenhouse:Flow Traders:flowtraders": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
         {
           "id": "a111434a59babaf98f9c",
@@ -1016,11 +992,11 @@
       ]
     },
     "greenhouse:The Trade Desk:thetradedesk": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": []
     },
     "greenhouse:Neuralink:neuralink": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
         {
           "id": "8e61c560df45774acf66",
@@ -1109,38 +1085,14 @@
       ]
     },
     "greenhouse:IMC Trading:imc": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
-        {
-          "id": "17ffa0b2d18c37ad2d62",
-          "company": "IMC Trading",
-          "title": "Quantitative Research Intern 2027",
-          "location": "Hong Kong, Hong Kong",
-          "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941208101",
-          "source": "IMC Trading",
-          "track": "Quant",
-          "term": "Term unspecified",
-          "confidence": "Possible",
-          "score": 30
-        },
         {
           "id": "e044db441ed1892b6ac8",
           "company": "IMC Trading",
           "title": "Quantitative Trader Intern",
           "location": "Amsterdam, Netherlands",
           "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4936262101",
-          "source": "IMC Trading",
-          "track": "Quant",
-          "term": "Term unspecified",
-          "confidence": "Possible",
-          "score": 30
-        },
-        {
-          "id": "c3f659da834695735da4",
-          "company": "IMC Trading",
-          "title": "Quantitative Trader Intern 2027",
-          "location": "Hong Kong, Hong Kong",
-          "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941205101",
           "source": "IMC Trading",
           "track": "Quant",
           "term": "Term unspecified",
@@ -1174,7 +1126,7 @@
       ]
     },
     "greenhouse:Man Group:mangroup": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
         {
           "id": "777868d424d967d443e0",
@@ -1191,7 +1143,7 @@
       ]
     },
     "ashby:Netic:netic": {
-      "checked_at": "2026-12-02T04:34:08+00:00",
+      "checked_at": "2026-12-03T09:07:25+00:00",
       "jobs": [
         {
           "id": "a0333f2017140cd85654",
@@ -1208,5 +1160,5 @@
       ]
     }
   },
-  "last_checked_at": "2026-12-02T04:34:08+00:00"
+  "last_checked_at": "2026-12-03T09:07:25+00:00"
 }

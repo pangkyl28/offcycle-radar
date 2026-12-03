@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-02T04:34:08+00:00",
+  "updated_at": "2026-12-03T09:07:25+00:00",
   "jobs": [
-    {
-      "id": "42bd1ea97d24fe3375c5",
-      "company": "Belvedere Trading",
-      "title": "Quantitative Trading Intern - Winter Quarter 2027",
-      "location": "Chicago",
-      "url": "https://jobs.lever.co/belvederetrading/8f06f221-8777-4a4d-b035-40882db5f4a0",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Winter 2027",
-      "confidence": "Confirmed",
-      "score": 75,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
     {
       "id": "c6354dcfe74ee12eed86",
       "company": "Point72",
@@ -65,6 +48,23 @@
       "score": 70,
       "sources": [
         "2027 US Internship List"
+      ],
+      "first_seen": "2026-11-09T06:38:19+00:00",
+      "is_new": false
+    },
+    {
+      "id": "270e3086dcbb39b4b4e6",
+      "company": "Millennium",
+      "title": "Off-Cycle Trading Intern, 2027, Hong Kong",
+      "location": "Hong Kong",
+      "url": "https://campusjobs.mlp.com/careers/job/755959251279",
+      "source": "QuantScraper 2027",
+      "track": "Quant",
+      "term": "Off-cycle",
+      "confidence": "Confirmed",
+      "score": 65,
+      "sources": [
+        "QuantScraper 2027"
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
@@ -119,7 +119,7 @@
         "Netic"
       ],
       "first_seen": "2026-12-02T04:34:08+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3a672fe705f196ec5430",
@@ -752,23 +752,6 @@
       "is_new": false
     },
     {
-      "id": "b3199e83b7fed82a4659",
-      "company": "Citadel",
-      "title": "Trader: Fixed Income & Macro Rotational Trader - Intern (US)",
-      "location": "Greenwich, Miami +1",
-      "url": "https://www.citadel.com/careers/details/trader-fixed-income-macro-rotational-trader-intern-us/",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
       "id": "a02fc80d003eba04e33a",
       "company": "Jump Trading",
       "title": "Campus Quantitative Trader (Intern)",
@@ -791,23 +774,6 @@
       "title": "Campus Quantitative Trader (Intern)",
       "location": "Singapore",
       "url": "https://www.jumptrading.com/hr/job?gh_jid=8027941",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "f011667dd000b690e4c0",
-      "company": "Virtu Financial",
-      "title": "2027 Internship - Quantitative Trading",
-      "location": "Singapore",
-      "url": "https://job-boards.greenhouse.io/virtu/jobs/5208637002",
       "source": "QuantScraper 2027",
       "track": "Quant",
       "term": "Term unspecified",
@@ -906,24 +872,6 @@
       "is_new": false
     },
     {
-      "id": "383c5ba2ea1c5d0df307",
-      "company": "IMC",
-      "title": "Quantitative Trader Intern 2027",
-      "location": "Hong Kong",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941205101",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027",
-        "IMC Trading"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
       "id": "ef2a416ba63719452f81",
       "company": "IMC",
       "title": "Trader Intern",
@@ -964,6 +912,23 @@
       "title": "Quantitative Trading Internship (Taiwan) - 2027",
       "location": "Taipei",
       "url": "https://www.optiver.com/join-us/jobs/trading/taipei/quantitative-trading-internship-taiwan-2027/",
+      "source": "QuantScraper 2027",
+      "track": "Quant",
+      "term": "Term unspecified",
+      "confidence": "Possible",
+      "score": 30,
+      "sources": [
+        "QuantScraper 2027"
+      ],
+      "first_seen": "2026-11-09T06:38:19+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f011667dd000b690e4c0",
+      "company": "Virtu Financial",
+      "title": "2027 Internship - Quantitative Trading",
+      "location": "Singapore",
+      "url": "https://job-boards.greenhouse.io/virtu/jobs/5208637002",
       "source": "QuantScraper 2027",
       "track": "Quant",
       "term": "Term unspecified",
@@ -1056,23 +1021,6 @@
       "score": 30,
       "sources": [
         "Point72"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "17ffa0b2d18c37ad2d62",
-      "company": "IMC Trading",
-      "title": "Quantitative Research Intern 2027",
-      "location": "Hong Kong, Hong Kong",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941208101",
-      "source": "IMC Trading",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "IMC Trading"
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
@@ -1388,7 +1336,7 @@
     {
       "name": "QuantScraper 2027",
       "status": "OK",
-      "matches": 26
+      "matches": 24
     },
     {
       "name": "2027 US Internship List",
@@ -1433,7 +1381,7 @@
     {
       "name": "IMC Trading",
       "status": "OK",
-      "matches": 5
+      "matches": 3
     },
     {
       "name": "Man Group",
@@ -1447,12 +1395,12 @@
     }
   ],
   "summary": {
-    "total": 81,
+    "total": 78,
     "swe": 36,
-    "quant": 45,
+    "quant": 42,
     "confirmed": 15,
-    "possible": 66,
-    "new_this_week": 2
+    "possible": 63,
+    "new_this_week": 1
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
 }
