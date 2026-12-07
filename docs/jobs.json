@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:14:08+00:00",
+  "updated_at": "2026-12-07T20:49:00+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -48,40 +48,6 @@
       "score": 70,
       "sources": [
         "2027 US Internship List"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "270e3086dcbb39b4b4e6",
-      "company": "Millennium",
-      "title": "Off-Cycle Trading Intern, 2027, Hong Kong",
-      "location": "Hong Kong",
-      "url": "https://campusjobs.mlp.com/careers/job/755959251279",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Off-cycle",
-      "confidence": "Confirmed",
-      "score": 65,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "1858533abef6e54e0247",
-      "company": "Millennium",
-      "title": "Off-Cycle Trading Intern, 2027, Shanghai",
-      "location": "Shanghai",
-      "url": "https://campusjobs.mlp.com/careers/job/755959251354",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Off-cycle",
-      "confidence": "Confirmed",
-      "score": 65,
-      "sources": [
-        "QuantScraper 2027"
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
@@ -338,23 +304,6 @@
       "score": 45,
       "sources": [
         "2027 US Internship List"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "c12bff9c6ce6aafc1026",
-      "company": "Jump Trading",
-      "title": "Campus Quantitative Trader (Intern)",
-      "location": "Chicago, New York",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=7848371",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 40,
-      "sources": [
-        "QuantScraper 2027"
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
@@ -854,42 +803,6 @@
       "is_new": false
     },
     {
-      "id": "d23512980a2aeb671b31",
-      "company": "IMC",
-      "title": "Quantitative Trader Intern",
-      "location": "Amsterdam",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4936262101",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027",
-        "IMC Trading"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ef2a416ba63719452f81",
-      "company": "IMC",
-      "title": "Trader Intern",
-      "location": "Amsterdam",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4939846101",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027",
-        "IMC Trading"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
       "id": "8ffe6614f0a17c4bce0d",
       "company": "Optiver",
       "title": "Quantitative Trading Internship (Singapore) - 2027",
@@ -1336,7 +1249,7 @@
     {
       "name": "QuantScraper 2027",
       "status": "OK",
-      "matches": 24
+      "matches": 19
     },
     {
       "name": "2027 US Internship List",
@@ -1381,7 +1294,7 @@
     {
       "name": "IMC Trading",
       "status": "OK",
-      "matches": 3
+      "matches": 1
     },
     {
       "name": "Man Group",
@@ -1395,11 +1308,11 @@
     }
   ],
   "summary": {
-    "total": 78,
+    "total": 73,
     "swe": 36,
-    "quant": 42,
-    "confirmed": 15,
-    "possible": 63,
+    "quant": 37,
+    "confirmed": 13,
+    "possible": 60,
     "new_this_week": 1
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
