@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:49:00+00:00",
+  "updated_at": "2026-12-08T19:34:36+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -1226,23 +1226,6 @@
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
-    },
-    {
-      "id": "9f26785cdfa0098afd78",
-      "company": "IMC Trading",
-      "title": "Software Engineer Intern 2027",
-      "location": "Hong Kong, Hong Kong",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941206101",
-      "source": "IMC Trading",
-      "track": "SWE",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 25,
-      "sources": [
-        "IMC Trading"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
     }
   ],
   "sources": [
@@ -1294,7 +1277,7 @@
     {
       "name": "IMC Trading",
       "status": "OK",
-      "matches": 1
+      "matches": 0
     },
     {
       "name": "Man Group",
@@ -1308,11 +1291,11 @@
     }
   ],
   "summary": {
-    "total": 73,
-    "swe": 36,
+    "total": 72,
+    "swe": 35,
     "quant": 37,
     "confirmed": 13,
-    "possible": 60,
+    "possible": 59,
     "new_this_week": 1
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
