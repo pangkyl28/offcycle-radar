@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:34:36+00:00",
+  "updated_at": "2026-12-09T22:30:01+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -684,23 +684,6 @@
       "is_new": false
     },
     {
-      "id": "010eafb88992a541591a",
-      "company": "Da Vinci",
-      "title": "Quant Trading Intern",
-      "location": "Amsterdam",
-      "url": "https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
       "id": "a02fc80d003eba04e33a",
       "company": "Jump Trading",
       "title": "Campus Quantitative Trader (Intern)",
@@ -774,6 +757,23 @@
       "title": "Quantitative Trader: Equity Quantitative Research - Intern (US)",
       "location": "Greenwich, Miami +1",
       "url": "https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us/",
+      "source": "QuantScraper 2027",
+      "track": "Quant",
+      "term": "Term unspecified",
+      "confidence": "Possible",
+      "score": 30,
+      "sources": [
+        "QuantScraper 2027"
+      ],
+      "first_seen": "2026-11-09T06:38:19+00:00",
+      "is_new": false
+    },
+    {
+      "id": "010eafb88992a541591a",
+      "company": "Da Vinci",
+      "title": "Quant Trading Intern",
+      "location": "Amsterdam",
+      "url": "https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101",
       "source": "QuantScraper 2027",
       "track": "Quant",
       "term": "Term unspecified",
@@ -1296,7 +1296,7 @@
     "quant": 37,
     "confirmed": 13,
     "possible": 59,
-    "new_this_week": 1
+    "new_this_week": 0
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
 }
