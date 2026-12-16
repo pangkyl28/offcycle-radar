@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:43:21+00:00",
+  "updated_at": "2026-12-16T02:58:15+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -236,23 +236,6 @@
       "score": 55,
       "sources": [
         "2027 US Internship List"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "46c38e6998c587e4c055",
-      "company": "Point72",
-      "title": "Quantitative Developer Intern",
-      "location": "New York",
-      "url": "https://boards.greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002",
-      "source": "Point72",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 55,
-      "sources": [
-        "Point72"
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
@@ -681,23 +664,6 @@
         "QuantScraper 2027"
       ],
       "first_seen": "2026-11-10T02:11:12+00:00",
-      "is_new": false
-    },
-    {
-      "id": "a02fc80d003eba04e33a",
-      "company": "Jump Trading",
-      "title": "Campus Quantitative Trader (Intern)",
-      "location": "Hong Kong, Shanghai",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027922",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
     },
     {
@@ -1232,7 +1198,7 @@
     {
       "name": "QuantScraper 2027",
       "status": "OK",
-      "matches": 19
+      "matches": 18
     },
     {
       "name": "2027 US Internship List",
@@ -1252,7 +1218,7 @@
     {
       "name": "Point72",
       "status": "OK",
-      "matches": 7
+      "matches": 6
     },
     {
       "name": "Chicago Trading Company",
@@ -1291,11 +1257,11 @@
     }
   ],
   "summary": {
-    "total": 72,
+    "total": 70,
     "swe": 35,
-    "quant": 37,
+    "quant": 35,
     "confirmed": 13,
-    "possible": 59,
+    "possible": 57,
     "new_this_week": 0
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."

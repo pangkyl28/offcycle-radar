@@ -119,7 +119,7 @@
   ],
   "snapshots": {
     "github_quant:QuantScraper 2027:https://raw.githubusercontent.com/quant-scraper/Quant-Internships-New-Grad-2027/main/README.md": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": [
         {
           "id": "85ca82677dc6dac59216",
@@ -199,18 +199,6 @@
           "title": "Trading Intern",
           "location": "Hong Kong",
           "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8102618",
-          "source": "QuantScraper 2027",
-          "track": "Quant",
-          "term": "Term unspecified",
-          "confidence": "Possible",
-          "score": 30
-        },
-        {
-          "id": "a02fc80d003eba04e33a",
-          "company": "Jump Trading",
-          "title": "Campus Quantitative Trader (Intern)",
-          "location": "Hong Kong, Shanghai",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8027922",
           "source": "QuantScraper 2027",
           "track": "Quant",
           "term": "Term unspecified",
@@ -352,7 +340,7 @@
       ]
     },
     "github_general:2027 US Internship List:https://raw.githubusercontent.com/sndsh404/summer-2027-internships/main/README.md": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": [
         {
           "id": "61340cad16a0223850af",
@@ -801,11 +789,11 @@
       ]
     },
     "lever:Belvedere Trading:belvederetrading": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": []
     },
     "lever:QuantCo:quantco-": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": [
         {
           "id": "5ced777b43bdc3725530",
@@ -822,7 +810,7 @@
       ]
     },
     "greenhouse:Point72:point72": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": [
         {
           "id": "7dde0d557120d1afa91b",
@@ -835,18 +823,6 @@
           "term": "Term unspecified",
           "confidence": "Possible",
           "score": 30
-        },
-        {
-          "id": "46c38e6998c587e4c055",
-          "company": "Point72",
-          "title": "Quantitative Developer Intern",
-          "location": "New York",
-          "url": "https://boards.greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002",
-          "source": "Point72",
-          "track": "Quant",
-          "term": "Term unspecified",
-          "confidence": "Possible",
-          "score": 55
         },
         {
           "id": "c6354dcfe74ee12eed86",
@@ -911,11 +887,11 @@
       ]
     },
     "greenhouse:Chicago Trading Company:ctccampusboard": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": []
     },
     "greenhouse:Flow Traders:flowtraders": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": [
         {
           "id": "a111434a59babaf98f9c",
@@ -932,11 +908,11 @@
       ]
     },
     "greenhouse:The Trade Desk:thetradedesk": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": []
     },
     "greenhouse:Neuralink:neuralink": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": [
         {
           "id": "8e61c560df45774acf66",
@@ -1025,11 +1001,11 @@
       ]
     },
     "greenhouse:IMC Trading:imc": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": []
     },
     "greenhouse:Man Group:mangroup": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": [
         {
           "id": "777868d424d967d443e0",
@@ -1046,7 +1022,7 @@
       ]
     },
     "ashby:Netic:netic": {
-      "checked_at": "2026-12-15T03:43:21+00:00",
+      "checked_at": "2026-12-16T02:58:15+00:00",
       "jobs": [
         {
           "id": "a0333f2017140cd85654",
@@ -1063,5 +1039,5 @@
       ]
     }
   },
-  "last_checked_at": "2026-12-15T03:43:21+00:00"
+  "last_checked_at": "2026-12-16T02:58:15+00:00"
 }
