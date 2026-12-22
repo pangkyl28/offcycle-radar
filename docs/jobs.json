@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:54:39+00:00",
+  "updated_at": "2026-12-22T01:30:08+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -304,23 +304,6 @@
       "score": 45,
       "sources": [
         "2027 US Internship List"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "eba142aaa64fb7ebf18b",
-      "company": "DRW",
-      "title": "Quantitative Trading Analyst Intern",
-      "location": "Chicago",
-      "url": "https://www.drw.com/work-at-drw/listings/quantitative-trading-analyst-intern-3375090",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 40,
-      "sources": [
-        "QuantScraper 2027"
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
@@ -1215,7 +1198,7 @@
     {
       "name": "QuantScraper 2027",
       "status": "OK",
-      "matches": 18
+      "matches": 17
     },
     {
       "name": "2027 US Internship List",
@@ -1274,11 +1257,11 @@
     }
   ],
   "summary": {
-    "total": 71,
+    "total": 70,
     "swe": 35,
-    "quant": 36,
+    "quant": 35,
     "confirmed": 14,
-    "possible": 57,
+    "possible": 56,
     "new_this_week": 1
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."

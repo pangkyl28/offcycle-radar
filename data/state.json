@@ -121,7 +121,7 @@
   ],
   "snapshots": {
     "github_quant:QuantScraper 2027:https://raw.githubusercontent.com/quant-scraper/Quant-Internships-New-Grad-2027/main/README.md": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": [
         {
           "id": "010eafb88992a541591a",
@@ -292,18 +292,6 @@
           "score": 30
         },
         {
-          "id": "eba142aaa64fb7ebf18b",
-          "company": "DRW",
-          "title": "Quantitative Trading Analyst Intern",
-          "location": "Chicago",
-          "url": "https://www.drw.com/work-at-drw/listings/quantitative-trading-analyst-intern-3375090",
-          "source": "QuantScraper 2027",
-          "track": "Quant",
-          "term": "Term unspecified",
-          "confidence": "Possible",
-          "score": 40
-        },
-        {
           "id": "8ffe6614f0a17c4bce0d",
           "company": "Optiver",
           "title": "Quantitative Trading Internship (Singapore) - 2027",
@@ -342,7 +330,7 @@
       ]
     },
     "github_general:2027 US Internship List:https://raw.githubusercontent.com/sndsh404/summer-2027-internships/main/README.md": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": [
         {
           "id": "61340cad16a0223850af",
@@ -791,11 +779,11 @@
       ]
     },
     "lever:Belvedere Trading:belvederetrading": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": []
     },
     "lever:QuantCo:quantco-": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": [
         {
           "id": "5ced777b43bdc3725530",
@@ -812,7 +800,7 @@
       ]
     },
     "greenhouse:Point72:point72": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": [
         {
           "id": "7dde0d557120d1afa91b",
@@ -889,11 +877,11 @@
       ]
     },
     "greenhouse:Chicago Trading Company:ctccampusboard": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": []
     },
     "greenhouse:Flow Traders:flowtraders": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": [
         {
           "id": "a111434a59babaf98f9c",
@@ -910,11 +898,11 @@
       ]
     },
     "greenhouse:The Trade Desk:thetradedesk": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": []
     },
     "greenhouse:Neuralink:neuralink": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": [
         {
           "id": "8e61c560df45774acf66",
@@ -1003,11 +991,11 @@
       ]
     },
     "greenhouse:IMC Trading:imc": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": []
     },
     "greenhouse:Man Group:mangroup": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": [
         {
           "id": "85ec35261e64d82b78e9",
@@ -1036,7 +1024,7 @@
       ]
     },
     "ashby:Netic:netic": {
-      "checked_at": "2026-12-21T16:54:39+00:00",
+      "checked_at": "2026-12-22T01:30:08+00:00",
       "jobs": [
         {
           "id": "a0333f2017140cd85654",
@@ -1053,5 +1041,5 @@
       ]
     }
   },
-  "last_checked_at": "2026-12-21T16:54:39+00:00"
+  "last_checked_at": "2026-12-22T01:30:08+00:00"
 }
