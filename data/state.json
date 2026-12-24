@@ -95,7 +95,9 @@
     "85ca82677dc6dac59216": "2026-11-19T16:36:48+00:00",
     "23aebdbd347fd4cba7f0": "2026-11-26T02:15:07+00:00",
     "a0333f2017140cd85654": "2026-12-02T04:34:08+00:00",
-    "85ec35261e64d82b78e9": "2026-12-17T22:50:33+00:00"
+    "85ec35261e64d82b78e9": "2026-12-17T22:50:33+00:00",
+    "c3a85c17357f0d8b8196": "2026-12-24T23:29:49+00:00",
+    "5e50860eed9a33113c4c": "2026-12-24T23:29:49+00:00"
   },
   "alerted": [
     "1858533abef6e54e0247",
@@ -106,10 +108,12 @@
     "3a672fe705f196ec5430",
     "42bd1ea97d24fe3375c5",
     "5ced777b43bdc3725530",
+    "5e50860eed9a33113c4c",
     "7474afa8374bffc32f68",
     "85ec35261e64d82b78e9",
     "a0333f2017140cd85654",
     "a111434a59babaf98f9c",
+    "c3a85c17357f0d8b8196",
     "c6354dcfe74ee12eed86",
     "cc85ebbf0543a522d3ee",
     "ccb24300e409363d70ae",
@@ -121,7 +125,7 @@
   ],
   "snapshots": {
     "github_quant:QuantScraper 2027:https://raw.githubusercontent.com/quant-scraper/Quant-Internships-New-Grad-2027/main/README.md": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": [
         {
           "id": "010eafb88992a541591a",
@@ -330,7 +334,7 @@
       ]
     },
     "github_general:2027 US Internship List:https://raw.githubusercontent.com/sndsh404/summer-2027-internships/main/README.md": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": [
         {
           "id": "61340cad16a0223850af",
@@ -779,11 +783,11 @@
       ]
     },
     "lever:Belvedere Trading:belvederetrading": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": []
     },
     "lever:QuantCo:quantco-": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": [
         {
           "id": "5ced777b43bdc3725530",
@@ -800,7 +804,7 @@
       ]
     },
     "greenhouse:Point72:point72": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": [
         {
           "id": "7dde0d557120d1afa91b",
@@ -813,6 +817,42 @@
           "term": "Term unspecified",
           "confidence": "Possible",
           "score": 30
+        },
+        {
+          "id": "c3a85c17357f0d8b8196",
+          "company": "Point72",
+          "title": "Quantitative Researcher Intern",
+          "location": "London, Paris, Hong Kong",
+          "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+          "source": "Point72",
+          "track": "Quant",
+          "term": "Spring 2027",
+          "confidence": "Confirmed",
+          "score": 65
+        },
+        {
+          "id": "5e50860eed9a33113c4c",
+          "company": "Point72",
+          "title": "Quantitative Researcher Intern",
+          "location": "Singapore",
+          "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+          "source": "Point72",
+          "track": "Quant",
+          "term": "Term unspecified",
+          "confidence": "Possible",
+          "score": 30
+        },
+        {
+          "id": "5e50860eed9a33113c4c",
+          "company": "Point72",
+          "title": "Quantitative Researcher Intern",
+          "location": "Singapore",
+          "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+          "source": "Point72",
+          "track": "Quant",
+          "term": "Spring 2027",
+          "confidence": "Confirmed",
+          "score": 65
         },
         {
           "id": "c6354dcfe74ee12eed86",
@@ -877,11 +917,11 @@
       ]
     },
     "greenhouse:Chicago Trading Company:ctccampusboard": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": []
     },
     "greenhouse:Flow Traders:flowtraders": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": [
         {
           "id": "a111434a59babaf98f9c",
@@ -898,11 +938,11 @@
       ]
     },
     "greenhouse:The Trade Desk:thetradedesk": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": []
     },
     "greenhouse:Neuralink:neuralink": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": [
         {
           "id": "8e61c560df45774acf66",
@@ -991,11 +1031,11 @@
       ]
     },
     "greenhouse:IMC Trading:imc": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": []
     },
     "greenhouse:Man Group:mangroup": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": [
         {
           "id": "85ec35261e64d82b78e9",
@@ -1024,7 +1064,7 @@
       ]
     },
     "ashby:Netic:netic": {
-      "checked_at": "2026-12-24T14:53:15+00:00",
+      "checked_at": "2026-12-24T23:29:49+00:00",
       "jobs": [
         {
           "id": "a0333f2017140cd85654",
@@ -1041,5 +1081,5 @@
       ]
     }
   },
-  "last_checked_at": "2026-12-24T14:53:15+00:00"
+  "last_checked_at": "2026-12-24T23:29:49+00:00"
 }

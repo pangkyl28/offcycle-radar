@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:53:15+00:00",
+  "updated_at": "2026-12-24T23:29:49+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -51,6 +51,40 @@
       ],
       "first_seen": "2026-11-09T06:38:19+00:00",
       "is_new": false
+    },
+    {
+      "id": "c3a85c17357f0d8b8196",
+      "company": "Point72",
+      "title": "Quantitative Researcher Intern",
+      "location": "London, Paris, Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+      "source": "Point72",
+      "track": "Quant",
+      "term": "Spring 2027",
+      "confidence": "Confirmed",
+      "score": 65,
+      "sources": [
+        "Point72"
+      ],
+      "first_seen": "2026-12-24T23:29:49+00:00",
+      "is_new": true
+    },
+    {
+      "id": "5e50860eed9a33113c4c",
+      "company": "Point72",
+      "title": "Quantitative Researcher Intern",
+      "location": "Singapore",
+      "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+      "source": "Point72",
+      "track": "Quant",
+      "term": "Spring 2027",
+      "confidence": "Confirmed",
+      "score": 65,
+      "sources": [
+        "Point72"
+      ],
+      "first_seen": "2026-12-24T23:29:49+00:00",
+      "is_new": true
     },
     {
       "id": "85ec35261e64d82b78e9",
@@ -1218,7 +1252,7 @@
     {
       "name": "Point72",
       "status": "OK",
-      "matches": 6
+      "matches": 9
     },
     {
       "name": "Chicago Trading Company",
@@ -1257,12 +1291,12 @@
     }
   ],
   "summary": {
-    "total": 70,
+    "total": 72,
     "swe": 35,
-    "quant": 35,
-    "confirmed": 14,
+    "quant": 37,
+    "confirmed": 16,
     "possible": 56,
-    "new_this_week": 1
+    "new_this_week": 2
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
 }
