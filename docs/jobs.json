@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:29:49+00:00",
+  "updated_at": "2026-12-25T14:49:35+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -67,7 +67,7 @@
         "Point72"
       ],
       "first_seen": "2026-12-24T23:29:49+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5e50860eed9a33113c4c",
@@ -84,7 +84,7 @@
         "Point72"
       ],
       "first_seen": "2026-12-24T23:29:49+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "85ec35261e64d82b78e9",
