@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:54:32+00:00",
+  "updated_at": "2026-12-28T17:53:13+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -53,11 +53,11 @@
       "is_new": false
     },
     {
-      "id": "c3a85c17357f0d8b8196",
+      "id": "5e50860eed9a33113c4c",
       "company": "Point72",
       "title": "Quantitative Researcher Intern",
-      "location": "London, Paris, Hong Kong",
-      "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+      "location": "Singapore",
+      "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
       "source": "Point72",
       "track": "Quant",
       "term": "Spring 2027",
@@ -70,11 +70,11 @@
       "is_new": false
     },
     {
-      "id": "5e50860eed9a33113c4c",
+      "id": "c3a85c17357f0d8b8196",
       "company": "Point72",
       "title": "Quantitative Researcher Intern",
-      "location": "Singapore",
-      "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+      "location": "London, Paris, Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
       "source": "Point72",
       "track": "Quant",
       "term": "Spring 2027",
@@ -803,23 +803,6 @@
       "is_new": false
     },
     {
-      "id": "8ffe6614f0a17c4bce0d",
-      "company": "Optiver",
-      "title": "Quantitative Trading Internship (Singapore) - 2027",
-      "location": "Singapore",
-      "url": "https://www.optiver.com/join-us/jobs/trading/singapore/quantitative-trading-internship-singapore-2027/",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
       "id": "f1e22f12a3ac11dbb0ac",
       "company": "Optiver",
       "title": "Quantitative Trading Internship (Taiwan) - 2027",
@@ -1232,7 +1215,7 @@
     {
       "name": "QuantScraper 2027",
       "status": "OK",
-      "matches": 17
+      "matches": 16
     },
     {
       "name": "2027 US Internship List",
@@ -1291,11 +1274,11 @@
     }
   ],
   "summary": {
-    "total": 72,
+    "total": 71,
     "swe": 35,
-    "quant": 37,
+    "quant": 36,
     "confirmed": 16,
-    "possible": 56,
+    "possible": 55,
     "new_this_week": 2
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
