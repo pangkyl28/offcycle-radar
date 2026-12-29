@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:53:13+00:00",
+  "updated_at": "2026-12-29T02:28:44+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -53,11 +53,11 @@
       "is_new": false
     },
     {
-      "id": "5e50860eed9a33113c4c",
+      "id": "c3a85c17357f0d8b8196",
       "company": "Point72",
       "title": "Quantitative Researcher Intern",
-      "location": "Singapore",
-      "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+      "location": "London, Paris, Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
       "source": "Point72",
       "track": "Quant",
       "term": "Spring 2027",
@@ -70,11 +70,11 @@
       "is_new": false
     },
     {
-      "id": "c3a85c17357f0d8b8196",
+      "id": "5e50860eed9a33113c4c",
       "company": "Point72",
       "title": "Quantitative Researcher Intern",
-      "location": "London, Paris, Hong Kong",
-      "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+      "location": "Singapore",
+      "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
       "source": "Point72",
       "track": "Quant",
       "term": "Spring 2027",
@@ -667,23 +667,6 @@
       "is_new": false
     },
     {
-      "id": "22ed911626d0368712de",
-      "company": "Millennium",
-      "title": "2027 Quantitative Modeler Intern, Tel Aviv",
-      "location": "Tel Aviv",
-      "url": "https://campusjobs.mlp.com/careers/job/755959686260",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-13T00:30:28+00:00",
-      "is_new": false
-    },
-    {
       "id": "5088edea507e640f4619",
       "company": "Millennium",
       "title": "2027 Quantitative Intern, Dublin (6 Month Internship)",
@@ -1215,7 +1198,7 @@
     {
       "name": "QuantScraper 2027",
       "status": "OK",
-      "matches": 16
+      "matches": 15
     },
     {
       "name": "2027 US Internship List",
@@ -1274,11 +1257,11 @@
     }
   ],
   "summary": {
-    "total": 71,
+    "total": 70,
     "swe": 35,
-    "quant": 36,
+    "quant": 35,
     "confirmed": 16,
-    "possible": 55,
+    "possible": 54,
     "new_this_week": 2
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
