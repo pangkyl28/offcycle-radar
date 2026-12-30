@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:45:03+00:00",
+  "updated_at": "2026-12-30T15:14:54+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -53,11 +53,11 @@
       "is_new": false
     },
     {
-      "id": "c3a85c17357f0d8b8196",
+      "id": "5e50860eed9a33113c4c",
       "company": "Point72",
       "title": "Quantitative Researcher Intern",
-      "location": "London, Paris, Hong Kong",
-      "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+      "location": "Singapore",
+      "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
       "source": "Point72",
       "track": "Quant",
       "term": "Spring 2027",
@@ -70,11 +70,11 @@
       "is_new": false
     },
     {
-      "id": "5e50860eed9a33113c4c",
+      "id": "c3a85c17357f0d8b8196",
       "company": "Point72",
       "title": "Quantitative Researcher Intern",
-      "location": "Singapore",
-      "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+      "location": "London, Paris, Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
       "source": "Point72",
       "track": "Quant",
       "term": "Spring 2027",
@@ -416,23 +416,6 @@
       "title": "Quantitative Research Intern",
       "location": "New York, Seattle",
       "url": "https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002",
-      "source": "Point72",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 40,
-      "sources": [
-        "Point72"
-      ],
-      "first_seen": "2026-11-09T06:38:19+00:00",
-      "is_new": false
-    },
-    {
-      "id": "fe7e2a4235cfd0c574ad",
-      "company": "Point72",
-      "title": "Quantitative Research Intern (NLP)",
-      "location": "New York",
-      "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
       "source": "Point72",
       "track": "Quant",
       "term": "Term unspecified",
@@ -1218,7 +1201,7 @@
     {
       "name": "Point72",
       "status": "OK",
-      "matches": 9
+      "matches": 8
     },
     {
       "name": "Chicago Trading Company",
@@ -1257,11 +1240,11 @@
     }
   ],
   "summary": {
-    "total": 70,
+    "total": 69,
     "swe": 35,
-    "quant": 35,
+    "quant": 34,
     "confirmed": 16,
-    "possible": 54,
+    "possible": 53,
     "new_this_week": 2
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
