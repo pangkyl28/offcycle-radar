@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:14:54+00:00",
+  "updated_at": "2026-12-31T00:29:31+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -650,23 +650,6 @@
       "is_new": false
     },
     {
-      "id": "5088edea507e640f4619",
-      "company": "Millennium",
-      "title": "2027 Quantitative Intern, Dublin (6 Month Internship)",
-      "location": "Dublin",
-      "url": "https://campusjobs.mlp.com/careers/job/755958176965",
-      "source": "QuantScraper 2027",
-      "track": "Quant",
-      "term": "Term unspecified",
-      "confidence": "Possible",
-      "score": 30,
-      "sources": [
-        "QuantScraper 2027"
-      ],
-      "first_seen": "2026-11-10T02:11:12+00:00",
-      "is_new": false
-    },
-    {
       "id": "010eafb88992a541591a",
       "company": "Da Vinci",
       "title": "Quant Trading Intern",
@@ -1181,7 +1164,7 @@
     {
       "name": "QuantScraper 2027",
       "status": "OK",
-      "matches": 15
+      "matches": 14
     },
     {
       "name": "2027 US Internship List",
@@ -1240,11 +1223,11 @@
     }
   ],
   "summary": {
-    "total": 69,
+    "total": 68,
     "swe": 35,
-    "quant": 34,
+    "quant": 33,
     "confirmed": 16,
-    "possible": 53,
+    "possible": 52,
     "new_this_week": 2
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
