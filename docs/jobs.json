@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:20:29+00:00",
+  "updated_at": "2027-01-01T00:43:49+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -1228,7 +1228,7 @@
     "quant": 33,
     "confirmed": 16,
     "possible": 52,
-    "new_this_week": 2
+    "new_this_week": 0
   },
   "message": "Matches are automatically classified, not independently verified as open or eligible. Check each posting before applying."
 }
