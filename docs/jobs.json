@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:43:49+00:00",
+  "updated_at": "2027-01-01T15:51:35+00:00",
   "jobs": [
     {
       "id": "c6354dcfe74ee12eed86",
@@ -84,23 +84,6 @@
         "Point72"
       ],
       "first_seen": "2026-12-24T23:29:49+00:00",
-      "is_new": false
-    },
-    {
-      "id": "85ec35261e64d82b78e9",
-      "company": "Man Group",
-      "title": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
-      "location": "London",
-      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
-      "source": "Man Group",
-      "track": "Quant",
-      "term": "Off-cycle",
-      "confidence": "Confirmed",
-      "score": 65,
-      "sources": [
-        "Man Group"
-      ],
-      "first_seen": "2026-12-17T22:50:33+00:00",
       "is_new": false
     },
     {
@@ -1214,7 +1197,7 @@
     {
       "name": "Man Group",
       "status": "OK",
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "Netic",
@@ -1223,10 +1206,10 @@
     }
   ],
   "summary": {
-    "total": 68,
+    "total": 67,
     "swe": 35,
-    "quant": 33,
-    "confirmed": 16,
+    "quant": 32,
+    "confirmed": 15,
     "possible": 52,
     "new_this_week": 0
   },
